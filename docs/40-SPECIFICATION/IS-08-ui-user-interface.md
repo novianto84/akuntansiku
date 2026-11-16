@@ -3,7 +3,7 @@
 ```text
 Document ID: IS-08
 Title: UI & User Interaction Specification (V1)
-Version: 1.2 (additive v1.1→v1.2: addendum HBA-DECISIONS-29/30/31/34 — revisi tampilan detail Unit arah D (empat permukaan) + permukaan Kotak Masuk pemberitahuan diskusi. Settled v1.1 content unchanged; no new business rule beyond those recorded HBA decisions.)
+Version: 1.3 (additive v1.2→v1.3: addendum HBA-DECISIONS-163 — status Open/Closed pada penawaran, daftar penawaran Open di layar Penawaran, dan riwayat penawaran/pesanan pada profil pelanggan yang internal. Settled v1.2 content unchanged; no new business rule beyond those recorded HBA decisions.)
 Status: APPROVED — HBA approval 2026-10-01 (see docs/90-AUDIT/IS08-APPROVAL-DECISIONS-01.md)
 Authority: AI Manager / Lead Architect (specification author). Business Authority owns all rules.
 Scope: Implementation-relevant UI behavior required for MitraSP CRM V1 internal operations.
@@ -223,6 +223,23 @@ no deviation arose) ✅.
 
 ---
 
-*End of IS-08 v1.2 (addendum HBA-DECISIONS-29/30/31/34/36, 2026-10-24).*
+## Addendum HBA-DECISIONS-163 (2026-11-16) — status penawaran di layar
+
+- **Layar Penawaran menampilkan penawaran `OPEN`.** Daftar penawaran yang terbuka
+  adalah isi utama halaman Penawaran; penawaran `CLOSED` hanya tampil bila staf
+  memintanya (satu kendali untuk menampilkan/menyembunyikan yang sudah ditutup).
+- **Status ditampilkan sebagai kata, bukan kode.** Setiap baris penawaran dan pesanan
+  menampilkan `Open` atau `Closed` beserta catatan penutupnya bila ada.
+- **Dua tindakan pada penawaran `OPEN`.** Staf dapat memindahkan penawaran menjadi
+  pesanan atau menutupnya; keduanya menghilangkan penawaran itu dari daftar Open
+  setelah selesai. Penutupan manual memakai bentuk konvensi HBA: satu tombol, lalu
+  jendela konfirmasi beralasan (catatan boleh kosong) dengan tombol kembali.
+- **Profil pelanggan memuat riwayat penawaran dan pesanan.** Kedua panel itu hanya
+  muncul pada layar internal perusahaan; tidak ada padanannya di portal pelanggan.
+- Nol aturan bisnis baru di luar HBA-DECISIONS-163.
+
+---
+
+*End of IS-08 v1.3 (addendum HBA-DECISIONS-29/30/31/34/36, 2026-10-24; HBA-DECISIONS-163, 2026-11-16).*
 
 

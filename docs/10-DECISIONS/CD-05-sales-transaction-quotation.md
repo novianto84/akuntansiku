@@ -237,3 +237,38 @@ Tidak ada status terminal tambahan seperti `REVOKED`.
 Konflik dengan keputusan LOCKED:
 
 > **STOP → REPORT → HUMAN**
+
+
+---
+
+## Addendum HBA-DECISIONS-163 (2026-11-16) — status penawaran `OPEN` / `CLOSED`
+
+Sumber: perintah HBA 2026-11-16 (verbatim pada `docs/90-AUDIT/HBA-DECISIONS-163.md`).
+Addendum ini aditif: tidak mengubah satu baris pun isi Q1–Q5 di atas; ia mencatat
+revisi HBA atas bagian yang disebutkan saja.
+
+- **Dua status penawaran.** Penawaran hanya memakai `OPEN` dan `CLOSED`. Penawaran
+  lahir `OPEN` pada saat dibuat.
+- **Penutupan penawaran.** Penawaran menjadi `CLOSED` bila ditutup manual oleh staf,
+  atau bila sudah dipindah menjadi pesanan; perpindahan menjadi pesanan menutup
+  penawaran secara otomatis, termasuk bila hanya sebagian baris yang dipesan.
+- **Revisi Q4 dan Q5.** Status `DRAFT` dan `PARTIALLY_CONVERTED` tidak dipakai pada V1;
+  alur nyata adalah `OPEN → CLOSED`. Bentuk status Q5 (`CLOSED` sebagai satu-satunya
+  penutupan terminal, tanpa `REVOKED`) tetap berlaku.
+- **Konsekuensi atas Q1/R-16.** Karena konversi menutup penawaran, satu penawaran
+  melahirkan satu pesanan pada V1; sisa baris yang tidak dipesan tidak dapat dipesan
+  dari penawaran yang sama. Ini konsekuensi langsung dari aturan HBA di atas, bukan
+  penafsiran baru — bila HBA menghendaki sisa baris tetap dapat dipesan, itu aturan
+  tambahan yang harus diputuskan terpisah.
+- **Penutupan manual.** Dijalankan langsung oleh staf yang berwenang; catatan penutup
+  boleh kosong dan tersimpan pada penawaran bila diisi. Alur pengajuan-persetujuan
+  Manager/Admin pada Q5 **belum diminta** pada rekaman ini dan tetap terbuka.
+- **Rekaman pelanggan.** Setiap penawaran dan setiap pesanan tersimpan pada profil
+  pelanggan; permukaan itu internal staf dan tidak diproyeksikan ke portal pelanggan
+  (lihat addendum IS-06).
+- Nol aturan bisnis baru di luar HBA-DECISIONS-163.
+
+---
+
+*End of CD-05 + Addendum HBA-DECISIONS-163 (2026-11-16). Isi Q1–Q5 di atas tetap
+sebagaimana dikunci; yang berubah hanya butir yang disebut addendum ini.*

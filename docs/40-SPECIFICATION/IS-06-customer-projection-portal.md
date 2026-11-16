@@ -3,7 +3,7 @@
 ```text
 Document ID: IS-06
 Title: Customer Projection & Portal
-Version: v1.4 (additive v1.3→v1.4: addendum HBA-DECISIONS-30/34 — berkas tingkat Unit yang boleh tampil di portal pelanggan (sertifikat, manual book, gambar unit) setelah penanda terbit Manager/Admin, dan tiga hal penyerahan unit yang tidak dicantumkan. Settled v1.3 content unchanged; no new business rule beyond those recorded HBA decisions.)
+Version: v1.5 (additive v1.4→v1.5: addendum HBA-DECISIONS-163 — penawaran dan pesanan pelanggan adalah riwayat internal staf dan TIDAK diproyeksikan ke portal pelanggan. Settled v1.4 content unchanged; no new business rule beyond that recorded HBA decision. Previous: v1.4 additive addendum HBA-DECISIONS-30/34 — berkas tingkat Unit yang boleh tampil di portal pelanggan setelah penanda terbit Manager/Admin, dan tiga hal penyerahan unit yang tidak dicantumkan.)
 Status: LOCKED / CANONICAL — BUSINESS AUTHORITY APPROVAL 2026-10-12 (HBA chat: kunci IS-06; v1.3 additive HBA-DECISIONS-16/17/18; settled v1.2 content retained, automatic elevation superseded by manual intake)
 Authority: AI Manager / Lead Architect (specification author); Business Authority owns business rules
 Scope: Customer-facing read behavior, eligibility, scope, visibility, and projection boundaries
@@ -572,5 +572,17 @@ document is **LOCKED / CANONICAL** as approved above.
 
 ---
 
-**IS-06 v1.4 (HBA 2026-10-12) + Addendum HBA-DECISIONS-22 (2026-10-13) + Addendum HBA-DECISIONS-30/34 (2026-10-24).**
+## Addendum HBA-DECISIONS-163 (2026-11-16) — penawaran & pesanan bukan proyeksi pelanggan
+
+- **Riwayat penawaran dan pesanan pelanggan bersifat internal.** Setiap penawaran dan
+  setiap pesanan tersimpan pada profil pelanggan dan hanya dapat dibuka oleh staf
+  internal; keduanya tidak termasuk isi proyeksi pelanggan dan tidak disajikan pada
+  portal perusahaan maupun portal unit.
+- **Batasnya sama dengan dossier internal perusahaan.** Tidak ada penanda terbit, tidak
+  ada tautan portal, dan tidak ada jalur baca tanpa sesi staf.
+- Nol aturan bisnis baru di luar HBA-DECISIONS-163.
+
+---
+
+**IS-06 v1.5 (HBA 2026-10-12) + Addendum HBA-DECISIONS-22 (2026-10-13) + Addendum HBA-DECISIONS-30/34 (2026-10-24) + Addendum HBA-DECISIONS-163 (2026-11-16).**
 

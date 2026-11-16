@@ -40,6 +40,19 @@ This register records current decision-document status and known Human Decision 
 > -31, -32, -33, -34. Catatan ini **aditif**: tidak mengubah baris mana pun di bawah, tidak membuat
 > keputusan bisnis, peran, izin, atau status baru di luar rekaman HBA di atas.
 
+> **Amendment note — status penawaran Open/Closed & riwayat pelanggan (2026-11-16, catatan oleh Hermes).**
+> HBA memerintahkan lewat chat: status penawaran hanya `OPEN` dan `CLOSED` (Open saat dibuat,
+> Closed saat ditutup manual atau saat dipindah menjadi pesanan), penawaran Open ditampilkan di
+> halaman Penawaran, dan setiap penawaran maupun pesanan tersimpan pada profil pelanggan yang
+> hanya boleh dibuka internal; HBA juga memerintahkan agar aturannya dikanonkan.
+> Catatan ini menghasilkan addendum CD-05 (revisi Q4/Q5: tanpa `DRAFT`/`PARTIALLY_CONVERTED`),
+> addendum IS-01 (E-44/E-45/R-16), addendum IS-06 (penawaran & pesanan bukan proyeksi pelanggan),
+> dan addendum IS-08 (permukaan layar), dengan rekaman audit `docs/90-AUDIT/HBA-DECISIONS-163.md`.
+> `PARTIALLY_CONVERTED` pada CD-05 Q4 dan syarat persetujuan Manager/Admin pada Q5 dicatat sebagai
+> TERTUNDA, bukan dijalankan sistem, sampai HBA memutuskan lain.
+> Catatan ini aditif: tidak mengubah baris mana pun di bawah, tidak membuat keputusan bisnis,
+> peran, izin, atau status baru.
+
 ## Current Decision Documents
 
 | Decision | Status | Canonical source | Traceability note |

@@ -1124,7 +1124,27 @@ by documentation reconciliation (§14 E-35): the template axis is REJECTED/unuse
 
 ---
 
-*End of IS-01 + Addendum HBA-DECISIONS-30/31/32/34/36 (2026-10-24). Next candidate (not started):
-**IS-02 WORKFLOW & STATE TRANSITION SPECIFICATION** — awaiting explicit Business Authority
-instruction. STOP.*
+## Addendum HBA-DECISIONS-163 (2026-11-16) — status Quotation & rekaman pelanggan
+
+- **E-44 Quotation membawa status dua nilai.** Status penawaran adalah `OPEN` saat
+  dibuat dan `CLOSED` saat ditutup manual atau saat penawaran dipindah menjadi pesanan.
+  Tidak ada nilai status lain pada V1 (revisi atas model `DRAFT`/`PARTIALLY_CONVERTED`
+  pada CD-05 Q4, lihat addendum CD-05 HBA-DECISIONS-163).
+- **Catatan penutup.** Penutupan menyimpan catatan penutup pada penawaran; catatan itu
+  boleh kosong.
+- **R-16 pada V1.** Konversi penawaran menjadi pesanan menutup penawaran, termasuk pada
+  konversi sebagian, sehingga satu penawaran melahirkan satu pesanan dan sisa barisnya
+  tidak menjadi outstanding pada penawaran itu. Relasi Quotation → Sales Order tetap
+  tercatat dan tertelusur.
+- **E-45 Sales Order.** Pesanan mencatat nomor penawaran asalnya bila ada; pesanan
+  mandiri tanpa penawaran tetap sah (tidak berubah dari CD-05 Q3).
+- **Kepemilikan rekaman.** Penawaran dan pesanan melekat pada perusahaan pelanggan
+  sebagai riwayat internal; proyeksi ke pelanggan diatur IS-06.
+- Nol aturan bisnis baru di luar HBA-DECISIONS-163.
+
+---
+
+*End of IS-01 + Addendum HBA-DECISIONS-30/31/32/34/36 (2026-10-24) + Addendum
+HBA-DECISIONS-163 (2026-11-16). Next candidate (not started): **IS-02 WORKFLOW & STATE
+TRANSITION SPECIFICATION** — awaiting explicit Business Authority instruction. STOP.*
 
