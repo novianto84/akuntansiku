@@ -14,6 +14,10 @@ Tabel baru `wo_material_plans` lewat migrasi v55 berisi barang, jumlah, satuan, 
 
 Sembilan uji domain hijau meliputi tanpa jejak saat rencana, peran yang diizinkan dan ditolak, ubah sebelum pakai, kunci setelah pakai, nonaktif lunak, jumlah boleh beda, cakupan workspace, dan ketiadaan field valuasi. Dua uji HTTP hijau meliputi alur penuh dan gerbang peran serta sesi. Uji pintu publik hijau dengan kedua rute baru terdaftar. Typecheck dan build hijau, keluaran cetak halaman 3 lolos sebelas asersi, bundle tayang memuat labelnya. Migrasi v55 sudah teraplikasi di database live lewat restart layanan, tabel dan kolom terverifikasi ada, dan rute baru menjawab 401 tanpa sesi yang membuktikan ia dirutekan bukan disembunyikan. Satu catatan bawaan: helper uji bersama make_wo_in_progress masih memanggil start eksplisit yang kini ditolak karena penugasan PRIMARY otomatis menggerakkan WO ke IN_PROGRESS — kerusakan bawaan di HEAD bersih yang juga menimpa uji pemakaian lama, bukan milik perubahan ini, sehingga uji rencana memakai WO OPEN langsung.
 
+## Revisi 2026-12-07 — Surat jalan tanpa kolom Satuan
+
+Atas arahan HBA, kolom Satuan dihapus dari halaman Surat Jalan Material karena satuan sudah menyatu pada kolom Rencana. Sel Dipakai yang masih kosong memakai tulisan terang isi dengan jumlah yang digunakan agar jelas diisi tangan. Perubahan presentasi saja, komit `c8ef3cc`, sudah tayang.
+
 ## Yang tidak diubah
 
 Kewenangan backend tidak berubah selain penambahan peran rencana di satu modul baru. Kanon dan keputusan bisnis tidak diubah selain yang HBA putuskan di atas. Penggabungan ke main menunggu gerbang HBA.
