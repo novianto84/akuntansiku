@@ -18,6 +18,10 @@ Layar masuk kini Google-only beserta petunjuk alurnya. Endpoint kata sandi di ba
 
 Typecheck dan build hijau, bundle tayang memuat tombol baru dan nol kemunculan frasa kata sandi, hash HTML yang disajikan sama dengan dist di disk, layanan UI sudah di-restart, dan peramban headless pada deployment live lolos lima asersi yaitu tombol Google ada, kata sandi dan nama pengguna dan kredensial dev tidak ada, dan petunjuk pendaftaran ada. Pekerjaan tersimpan pada cabang `feat/spk-print-20261207` komit `6e612e4`, sudah ter-push dan terkonfirmasi di server.
 
+## Revisi 2026-12-07 — Keterangan masuk ditulis ulang ramah pelanggan
+
+Atas arahan HBA, seluruh teks keterangan lama dihapus dan diganti dua blok singkat yaitu Untuk pelanggan berisi langkah masuk dengan Google lalu lengkapi tiga isian lalu verifikasi lalu portal terbuka plus pindai QR sambil menunggu, serta Untuk staf berisi satu kalimat akun Google yang seragam. Perubahan presentasi saja, komit `c204aa0`, sudah tayang dan lolos empat asersi peramban.
+
 ## Yang tidak diubah
 
 Akun, peran, data riwayat, kanon, dan keputusan bisnis tidak diubah. Penggabungan ke main menunggu gerbang HBA.
